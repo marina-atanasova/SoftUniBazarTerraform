@@ -1,0 +1,74 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Test results
+TestResults/
+*.trx
+
+# ASP.NET Core
+wwwroot/lib/
+
+# Environment / local configuration
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Secrets
+secrets.json
+secrets.*.json
+
+# Local databases
+*.mdf
+*.ldf
+*.ndf
+
+# SQL Server LocalDB
+App_Data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Publish output
+publish/
+*.publishsettings
+
+# Azure
+.azure/
+
+#terraform
+.terraform/
